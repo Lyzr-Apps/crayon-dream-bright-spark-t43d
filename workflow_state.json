@@ -1,0 +1,13 @@
+{
+  "agents": {
+    "doodle_generator_agent": {
+      "agent_id": "6995de1e735bfbbf0afc6257",
+      "name": "Doodle Generator Agent",
+      "type": "image_generation",
+      "has_image_output": true,
+      "has_voice": false,
+      "has_file_output": false,
+      "has_schedule": false
+    }
+  }
+}

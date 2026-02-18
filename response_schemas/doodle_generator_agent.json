@@ -1,0 +1,16 @@
+{
+  "agent_name": "Doodle Generator Agent",
+  "agent_id": "6995de1e735bfbbf0afc6257",
+  "agent_type": "image",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_schema": {
+    "description": "string - A brief description of the generated drawing",
+    "style_notes": "string - Notes about the childlike art style applied",
+    "prompt_used": "string - The augmented prompt that was used for image generation"
+  },
+  "module_outputs_schema": {
+    "artifact_files": ["array of image URLs"]
+  },
+  "notes": "Image agent. Access images via result.module_outputs.artifact_files (array of URLs). Access text response via result.response.result.description, result.response.result.style_notes, result.response.result.prompt_used. module_outputs is at the TOP level of result, NOT inside result.response."
+}

@@ -1,0 +1,11 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Prompt", "nodeCategory": "input"},
+    {"id": "doodle_agent", "type": "Agent", "label": "Doodle Generator Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Generated Drawing", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "doodle_agent"},
+    {"source": "doodle_agent", "target": "output_node"}
+  ]
+}

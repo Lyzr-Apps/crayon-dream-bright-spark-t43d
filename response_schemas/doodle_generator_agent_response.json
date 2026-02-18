@@ -1,0 +1,26 @@
+{
+  "agent_name": "Doodle Generator Agent",
+  "agent_id": "6995de1e735bfbbf0afc6257",
+  "description": "Takes user's text prompt and generates a cartoonish image in the style of a 5-year-old child's crayon drawing.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "description": "string",
+    "style_notes": "string",
+    "prompt_used": "string"
+  },
+  "example_response": {
+    "description": "A brief description of the generated drawing",
+    "style_notes": "Notes about the childlike art style applied",
+    "prompt_used": "The augmented prompt that was used for image generation"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
